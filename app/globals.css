@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #fbf3f5;
+  --color-brand-100: #f6e3e9;
+  --color-brand-200: #eec6d2;
+  --color-brand-300: #e09db1;
+  --color-brand-400: #cf6e8b;
+  --color-brand-500: #b94c6d;
+  --color-brand-600: #a3445c;
+  --color-brand-700: #87354a;
+  --color-brand-800: #712f40;
+  --color-brand-900: #602b39;
+  --color-gold-400: #d4b15f;
+  --color-gold-500: #c9a227;
+  --color-ink: #2a2025;
+  --font-sans: var(--font-tajawal), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --background: #faf7f8;
+  --foreground: #2a2025;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-tajawal), Arial, Helvetica, sans-serif;
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #d8c4cb; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #c2a6af; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up { animation: fadeUp 0.5s ease both; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
